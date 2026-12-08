@@ -1,6 +1,7 @@
 # ReviewBench
 
 [![ReviewBench CI](https://github.com/knap12/ReviewBench/actions/workflows/ci.yml/badge.svg)](https://github.com/knap12/ReviewBench/actions/workflows/ci.yml)
+[![Docker Build and Test](https://github.com/knap12/ReviewBench/actions/workflows/docker.yml/badge.svg)](https://github.com/knap12/ReviewBench/actions/workflows/docker.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -20,7 +21,7 @@ It is an early-stage, AI-assisted portfolio project demonstrating engineering pr
 - Security-conscious input and path validation
 - Automated unit and regression testing
 - GitHub Actions continuous integration
-- Docker-based testing environments
+- Verified Docker-based testing environments
 - Structured contribution and code review guidelines
 
 ## Technology Stack
@@ -74,7 +75,14 @@ docker run --rm --network none reviewbench
 ```text
 ReviewBench/
 ├── .github/
-│   └── workflows/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   └── feature_request.md
+│   ├── workflows/
+│   │   ├── ci.yml
+│   │   └── docker.yml
+│   ├── CODEOWNERS
+│   └── pull_request_template.md
 ├── examples/
 │   ├── rubric.json
 │   └── TASK.md
@@ -85,10 +93,11 @@ ReviewBench/
 ├── tests/
 │   ├── test_cli.py
 │   └── test_core.py
-├── Dockerfile
-├── pyproject.toml
+├── .gitignore
 ├── CONTRIBUTING.md
+├── Dockerfile
 ├── LICENSE
+├── pyproject.toml
 └── README.md
 ```
 
@@ -119,7 +128,7 @@ GitHub Actions automatically runs the test suite across Python 3.11 and 3.12.
 
 The CI workflow includes automated testing and code coverage reporting.
 
-GitHub Actions CI has successfully passed. Docker configuration is provided; container execution has not yet been verified.
+GitHub Actions CI has successfully passed on Python 3.11 and 3.12. Docker image construction and isolated container testing have also been verified through GitHub Actions.
 
 ## Security and Limitations
 
