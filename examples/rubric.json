@@ -1,0 +1,1 @@
+{"criteria":[{"id":"correctness","weight":3},{"id":"regression-test","weight":1}],"evidence":{"correctness":true,"regression-test":false}}

@@ -1,0 +1,2 @@
+# Contributing
+Open an issue with a reproducible case, expected behavior and impact. Keep pull requests focused; add regression tests, document compatibility changes and run the local test suite. Review correctness, edge cases, security assumptions and maintainability separately. Record actual review evidence rather than inventing results. Disclose AI assistance where applicable. No established maintainer team or review history is claimed.
