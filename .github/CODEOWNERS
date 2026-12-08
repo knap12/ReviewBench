@@ -1,0 +1,11 @@
+# Default repository code owner
+* @knap12
+
+# Core application
+/reviewbench/ @knap12
+
+# Automated tests
+/tests/ @knap12
+
+# CI infrastructure
+/.github/workflows/ @knap12
